@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-skills",
+  "description": "Multi-agent development workflow skills: phase builds, issue remediation, and codebase review using Codex, Gemini, and Copilot.",
+  "owner": {
+    "name": "Tony Kapinos",
+    "url": "https://github.com/buymeagoat"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "description": "agent-phase-loop, agent-remediate-loop, agent-review-loop, llm-install",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
