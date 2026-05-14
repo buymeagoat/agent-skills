@@ -1,6 +1,6 @@
 {
-  "name": "agent-skills",
-  "description": "Multi-agent development workflow skills: phase-driven builds, issue remediation, and full codebase review using Codex, Gemini, and Copilot.",
+  "name": "buymeagoat-skills",
+  "description": "Multi-agent development workflow skills: phase builds, issue remediation, and codebase review using Codex, Gemini, and Copilot.",
   "author": {
     "name": "Tony Kapinos",
     "url": "https://github.com/buymeagoat"
